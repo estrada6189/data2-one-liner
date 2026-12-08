@@ -8,8 +8,8 @@ renaming every variable in a codebase to data2.
 from pathlib import Path
 
 LINE = (
-    "I renamed every variable to data2 so there is one name to learn, "
-    "one search that finds everything, and no naming debate left to have."
+    "I renamed every variable to data2: one name to learn, "
+    "one search that finds everything, and no naming debate left to settle."
 )
 
 
